@@ -1,0 +1,51 @@
+body{
+    font-family: Arial;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+nav{
+    background: black;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+h2{
+    margin: 0;
+}
+
+.products{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.card{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 220px;
+    text-align: center;
+}
+
+.card img{
+    width: 100%;
+}
+
+button{
+    background: blue;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
